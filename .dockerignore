@@ -1,0 +1,15 @@
+**
+!package.json
+!yarn.lock
+!next.config.ts
+!postcss.config.mjs
+!tailwind.config.ts
+!eslint.config.mjs
+!tsconfig.json
+!src/
+!src/**
+!public/
+!public/**
+**/.env*
+**/*.pem
+**/*.key
